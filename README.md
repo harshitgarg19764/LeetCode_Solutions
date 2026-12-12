@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0338-counting-bits](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0338-counting-bits) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1137-n-th-tribonacci-number](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/1137-n-th-tribonacci-number) |
 ## Heap (Priority Queue)
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0338-counting-bits) |
 ## Algorithm X
 |  |
 | ------- |
