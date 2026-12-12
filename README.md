@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0046-permutations](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0136-single-number) |
@@ -73,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 | [0338-counting-bits](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0338-counting-bits) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1137-n-th-tribonacci-number](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/1137-n-th-tribonacci-number) |
@@ -157,5 +159,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0053-maximum-subarray) |
 | [0191-number-of-1-bits](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0191-number-of-1-bits) |
 <!---LeetCode Topics End-->
