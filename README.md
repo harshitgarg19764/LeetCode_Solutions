@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0127-word-ladder](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0127-word-ladder) |
 ## Bidirectional Search
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0125-valid-palindrome) |
 | [0455-assign-cookies](https://github.com/harshitgarg19764/LeetCode_Solutions/tree/master/0455-assign-cookies) |
 ## Greedy
 |  |
